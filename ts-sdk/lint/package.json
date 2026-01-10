@@ -8,7 +8,7 @@
     "lint": "cd ../.. && prettier --check './**/*.{js,jsx,ts,tsx,json}' && eslint -c ts-sdk/lint/eslint.config.js"
   },
   "devDependencies": {
-    "eslint": "^9.23.0",
+    "eslint": "^9.39.2",
     "prettier": "^3.5.3",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.46.1"
